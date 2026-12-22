@@ -167,9 +167,3 @@ The prototype follows these stages:
 Research prototype – initial implementation and experimental evaluation.
 
 Developed as an independent computer science and cloud infrastructure research project.
-```
-
-**Important:** Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual repository URL before publishing.
-
-### Next
-Save the file. Then we'll upload the finalized README and project updates to GitHub.
