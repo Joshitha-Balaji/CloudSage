@@ -1,0 +1,11 @@
+Server_ID,CPU_Usage,Memory_Usage,Storage_Usage,Network_Usage,Power_Consumption
+Server_01,35,45,60,30,120
+Server_02,85,90,75,80,250
+Server_03,20,25,30,15,80
+Server_04,65,70,85,60,190
+Server_05,95,95,90,95,300
+Server_06,15,20,25,10,65
+Server_07,55,60,50,45,150
+Server_08,75,80,70,85,220
+Server_09,30,35,40,25,100
+Server_10,90,85,95,90,280

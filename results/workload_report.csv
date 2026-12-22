@@ -1,0 +1,11 @@
+Server_ID,CPU_Usage,Memory_Usage,Storage_Usage,Network_Usage,Power_Consumption,Workload_Score,Workload_Category
+Server_01,35,45,60,30,120,36.666666666666664,Light Workload
+Server_02,85,90,75,80,250,85.0,Heavy Workload
+Server_03,20,25,30,15,80,20.0,Light Workload
+Server_04,65,70,85,60,190,65.0,Moderate Workload
+Server_05,95,95,90,95,300,95.0,Heavy Workload
+Server_06,15,20,25,10,65,15.0,Light Workload
+Server_07,55,60,50,45,150,53.333333333333336,Moderate Workload
+Server_08,75,80,70,85,220,80.0,Heavy Workload
+Server_09,30,35,40,25,100,30.0,Light Workload
+Server_10,90,85,95,90,280,88.33333333333333,Heavy Workload

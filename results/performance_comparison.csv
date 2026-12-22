@@ -1,0 +1,3 @@
+Strategy,Accepted Workloads,Rejected Workloads,Average Utilization (%),Maximum Resource Usage (%)
+Baseline,8,0,71.5,95
+Resource Aware,8,0,71.5,95

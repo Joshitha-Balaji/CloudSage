@@ -1,0 +1,11 @@
+Server_ID,CPU_Usage,Memory_Usage,Storage_Usage,Network_Usage,Power_Consumption,Failure_Risk_Score,Risk_Level
+Server_01,35,45,60,30,120,0,Low Risk
+Server_02,85,90,75,80,250,70,High Risk
+Server_03,20,25,30,15,80,0,Low Risk
+Server_04,65,70,85,60,190,15,Low Risk
+Server_05,95,95,90,95,300,100,High Risk
+Server_06,15,20,25,10,65,0,Low Risk
+Server_07,55,60,50,45,150,0,Low Risk
+Server_08,75,80,70,85,220,40,Moderate Risk
+Server_09,30,35,40,25,100,0,Low Risk
+Server_10,90,85,95,90,280,85,High Risk
